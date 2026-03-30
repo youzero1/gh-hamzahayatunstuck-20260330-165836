@@ -1,0 +1,11 @@
+{
+  "name": "homepage",
+  "version": "1.0.0",
+  "description": "A simple HTML/CSS homepage",
+  "scripts": {
+    "start": "npx serve . -p 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
